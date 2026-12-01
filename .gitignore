@@ -1,0 +1,8 @@
+secrets.h
+board_config.h
+*.pem
+*.key
+*.jpg
+*.jpeg
+.DS_Store
+build/
